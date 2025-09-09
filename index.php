@@ -19,10 +19,10 @@ if ($action === 'index') {
     $controller->add();
 } elseif ($action === 'save' && $_SERVER['REQUEST_METHOD'] === 'POST') {
     // foydalanuvchini saqlash
-    $controller->ave($_POST['name'], $_POST['email']);
+    $controller->save($_POST['name'], $_POST['email']);
 } else {
     echo "Sahifa topilmadi !";
 }
 
 // amallarni chaqirish
-$controller->index();
+// $controller->index();

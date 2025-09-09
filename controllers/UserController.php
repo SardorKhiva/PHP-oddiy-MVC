@@ -7,7 +7,7 @@ class UserController
 {
     private $model;
 
-    private function __construct()
+    public function __construct()
     {
         // model obyektini hosil qilish
         $this->model = new UserModel();
