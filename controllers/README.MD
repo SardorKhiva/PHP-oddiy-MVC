@@ -1,1 +1,0 @@
-# PHP da oddiy MVC ga misol 

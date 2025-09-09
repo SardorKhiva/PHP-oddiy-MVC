@@ -1,3 +1,8 @@
+<?php
+// === Foydalanuvchilar ro'yhatini ko'rsatilishi ===
+// bu yerga kontroller $users o'zgaruvchisini yuboradi 
+?>
+
 <!DOCTYPE html>
 <html lang="uz">
 
@@ -10,6 +15,7 @@
 <body>
     <h1> Foydalanuvchilar </h1>
     <ul>
+        <!-- user larni birma-bir tanlab olib chiqarish -->
         <?php foreach ($users as $user): ?>
             <li>
                 <?= $user['id'] ?> - <?= htmlspecialchars($user['name']) ?>
@@ -17,6 +23,10 @@
             </li>
         <?php endforeach; ?>
     </ul>
+
+    <!-- Qo'shish formasiga havola  -->
+    <a href="?action=add">Foydalanuvchi qo'shish</a>
+
 </body>
 
 </html>
